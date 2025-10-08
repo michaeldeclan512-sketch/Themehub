@@ -177,10 +177,17 @@ export default function LandingPage() {
         </div>
 
         {/* Footer */}
-        <footer className="mt-auto pt-12 text-center">
+        <footer className="mt-auto pt-12 text-center space-y-2">
           <p className="text-sm text-white/70" data-testid="text-footer">
             © 2025 YourProjectName
           </p>
+          <a
+            href="/admin"
+            className="text-sm text-white/60 hover:text-white/90 underline block"
+            data-testid="link-admin"
+          >
+            Admin Panel
+          </a>
         </footer>
       </div>
     </div>
